@@ -15,6 +15,18 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 
+  <!-- Seguimiento de Conversión (Opcional): Descomenta y coloca tu ID de GA4 o dominio en Plausible -->
+  <!--
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-XXXXXXXXXX');
+  </script>
+  -->
+  <!-- <script defer data-domain="hrms-honduras.surge.sh" src="https://plausible.io/js/script.js"></script> -->
+
   <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
@@ -57,6 +69,20 @@
       object-position: top center;
       display: block;
     }
+    @keyframes chatbotDotBounce {
+      0%, 80%, 100% { transform: translateY(0); opacity: 0.45; }
+      40% { transform: translateY(-4px); opacity: 1; }
+    }
+    .chatbot-dot {
+      display: inline-block;
+      width: 6px;
+      height: 6px;
+      border-radius: 9999px;
+      background-color: #64748b;
+      animation: chatbotDotBounce 1.1s infinite ease-in-out;
+    }
+    .chatbot-dot:nth-child(2) { animation-delay: 0.16s; }
+    .chatbot-dot:nth-child(3) { animation-delay: 0.32s; }
   </style>
 </head>
 <body class="bg-white text-slate-800 font-sans antialiased selection:bg-zkBlue selection:text-white">
@@ -92,11 +118,11 @@
            class="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-lg text-xs font-extrabold text-zkBlue bg-zkBlue-light hover:bg-zkBlue hover:text-white transition-all">
           <span>⬇ Instalador 30 Días</span>
         </a>
-        <a href="https://wa.me/50496447721?text=Hola%2C%20vi%20la%20p%C3%A1gina%20web%20actualizada%20de%20HRMS%20Honduras%20y%20me%20gustar%C3%ADa%20probar%20la%20demo%20para%20automatizar%20mi%20planilla%20y%20asistencia."
+        <a href="https://wa.me/50493688877?text=Hola%2C%20vi%20la%20p%C3%A1gina%20web%20actualizada%20de%20HRMS%20Honduras%20y%20me%20gustar%C3%ADa%20probar%20la%20demo%20para%20automatizar%20mi%20planilla%20y%20asistencia."
            target="_blank" rel="noopener noreferrer"
            class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg text-sm font-bold text-white bg-zkGreen hover:bg-zkGreen-hover shadow-sm transition-all">
           <span>WhatsApp</span>
-          <span class="text-xs bg-white/20 px-2 py-0.5 rounded">+504 9644-7721</span>
+          <span class="text-xs bg-white/20 px-2 py-0.5 rounded">+504 9368-8877</span>
         </a>
       </div>
 
@@ -121,10 +147,10 @@
          class="block w-full text-center py-2.5 rounded-lg text-sm font-bold text-white bg-zkBlue">
         ⬇ Descargar Instalador (Prueba 30 Días)
       </a>
-      <a href="https://wa.me/50496447721?text=Hola%2C%20vi%20la%20p%C3%A1gina%20web%20de%20HRMS%20Honduras%20y%20me%20gustar%C3%ADa%20probar%20la%20demo."
+      <a href="https://wa.me/50493688877?text=Hola%2C%20vi%20la%20p%C3%A1gina%20web%20de%20HRMS%20Honduras%20y%20me%20gustar%C3%ADa%20probar%20la%20demo."
          target="_blank" rel="noopener noreferrer"
          class="block w-full text-center py-2.5 rounded-lg text-sm font-bold text-white bg-zkGreen">
-        WhatsApp Comercial (9644-7721)
+        WhatsApp Comercial (9368-8877)
       </a>
     </div>
   </header>
@@ -176,10 +202,10 @@
               </svg>
               Descargar Prueba Gratis (30 Días)
             </a>
-            <a href="https://wa.me/50496447721?text=Hola%2C%20vi%20la%20p%C3%A1gina%20web%20de%20HRMS%20Honduras%20con%20las%20nuevas%20actualizaciones%20y%20me%20gustar%C3%ADa%20agendar%20una%20demo."
+            <a href="https://wa.me/50493688877?text=Hola%2C%20vi%20la%20p%C3%A1gina%20web%20de%20HRMS%20Honduras%20con%20las%20nuevas%20actualizaciones%20y%20me%20gustar%C3%ADa%20agendar%20una%20demo."
                target="_blank" rel="noopener noreferrer"
                class="inline-flex items-center justify-center gap-2 px-6 py-4 rounded-xl text-sm sm:text-base font-bold text-white bg-zkBlue hover:bg-zkBlue-dark shadow-md transition-all">
-              Agendar Demo (9644-7721)
+              Agendar Demo (9368-8877)
             </a>
           </div>
         </div>
@@ -778,7 +804,7 @@
           <div class="flex flex-wrap items-center gap-4 text-xs text-blue-200 pt-1">
             <span class="flex items-center gap-1.5"><strong class="text-zkGreen">✓</strong> Incluye base de datos de demostración editable</span>
             <span class="flex items-center gap-1.5"><strong class="text-zkGreen">✓</strong> Candado único por equipo (HWID)</span>
-            <span class="flex items-center gap-1.5"><strong class="text-zkGreen">✓</strong> Soporte directo por WhatsApp: +504 9644-7721</span>
+            <span class="flex items-center gap-1.5"><strong class="text-zkGreen">✓</strong> Soporte directo por WhatsApp: +504 9368-8877</span>
           </div>
         </div>
 
@@ -899,7 +925,7 @@
             </ul>
           </div>
 
-          <a href="https://wa.me/50496447721?text=Hola%2C%20me%20interesa%20el%20Plan%20Emprendedor%20(hasta%2015%20empleados)%20de%20HRMS%20Honduras."
+          <a href="https://wa.me/50493688877?text=Hola%2C%20me%20interesa%20el%20Plan%20Emprendedor%20(hasta%2015%20empleados)%20de%20HRMS%20Honduras."
              target="_blank" rel="noopener noreferrer"
              class="mt-8 block w-full py-3.5 px-5 rounded-xl text-center text-sm font-bold text-zkBlue bg-zkBlue-light hover:bg-zkBlue hover:text-white transition-colors">
             Elegir Plan Emprendedor
@@ -943,7 +969,7 @@
             </ul>
           </div>
 
-          <a href="https://wa.me/50496447721?text=Hola%2C%20me%20interesa%20el%20Plan%20PYME%20Pro%20(hasta%2035%20empleados)%20de%20HRMS%20Honduras."
+          <a href="https://wa.me/50493688877?text=Hola%2C%20me%20interesa%20el%20Plan%20PYME%20Pro%20(hasta%2035%20empleados)%20de%20HRMS%20Honduras."
              target="_blank" rel="noopener noreferrer"
              class="mt-8 block w-full py-3.5 px-5 rounded-xl text-center text-sm font-bold text-white bg-zkGreen hover:bg-zkGreen-hover shadow-md transition-colors">
             Solicitar Plan PYME Pro
@@ -983,7 +1009,7 @@
             </ul>
           </div>
 
-          <a href="https://wa.me/50496447721?text=Hola%2C%20me%20interesa%20el%20Plan%20Empresa%20(hasta%2075%20empleados)%20de%20HRMS%20Honduras."
+          <a href="https://wa.me/50493688877?text=Hola%2C%20me%20interesa%20el%20Plan%20Empresa%20(hasta%2075%20empleados)%20de%20HRMS%20Honduras."
              target="_blank" rel="noopener noreferrer"
              class="mt-8 block w-full py-3.5 px-5 rounded-xl text-center text-sm font-bold text-zkBlue bg-zkBlue-light hover:bg-zkBlue hover:text-white transition-colors">
             Elegir Plan Empresa
@@ -1010,7 +1036,7 @@
              class="inline-flex items-center justify-center px-5 py-3.5 rounded-xl text-sm font-bold text-zkBlue bg-white border-2 border-zkBlue hover:bg-zkBlue hover:text-white shadow-sm transition-all">
             📄 Ver Cotización Formal PDF
           </a>
-          <a href="https://wa.me/50496447721?text=Hola%2C%20me%20interesa%20cotizar%20un%20Paquete%20Llave%20en%20Mano%20(desde%20L.%207%2C900)%20de%20HRMS%20Honduras%20con%20instalaci%C3%B3n%20y%20capacitaci%C3%B3n."
+          <a href="https://wa.me/50493688877?text=Hola%2C%20me%20interesa%20cotizar%20un%20Paquete%20Llave%20en%20Mano%20(desde%20L.%207%2C900)%20de%20HRMS%20Honduras%20con%20instalaci%C3%B3n%20y%20capacitaci%C3%B3n."
              target="_blank" rel="noopener noreferrer"
              class="inline-flex items-center justify-center px-6 py-3.5 rounded-xl text-sm font-bold text-white bg-zkGreen hover:bg-zkGreen-hover shadow-sm transition-all">
             Cotizar Llave en Mano →
@@ -1031,7 +1057,7 @@
             Defina la <strong>Hora de Entrada, Hora de Salida y Jornada (+25%, +50%, +75% o +100%)</strong> al contratar al empleado. Al marcar su salida en el reloj ZKTeco o lector QR USB, el sistema calcula el tiempo extra y lo envía automáticamente a la planilla (con interruptor activable/desactivable y minutos de tolerancia). <em>Incluido sin costo adicional en el Paquete Empresa Total.</em>
           </p>
         </div>
-        <a href="https://wa.me/50496447721?text=Hola%2C%20me%20interesa%20agregar%20el%20M%C3%B3dulo%20de%20Horarios%20y%20Horas%20Extras%20Autom%C3%A1ticas%20en%20HRMS%20Honduras."
+        <a href="https://wa.me/50493688877?text=Hola%2C%20me%20interesa%20agregar%20el%20M%C3%B3dulo%20de%20Horarios%20y%20Horas%20Extras%20Autom%C3%A1ticas%20en%20HRMS%20Honduras."
            target="_blank" rel="noopener noreferrer"
            class="shrink-0 inline-flex items-center justify-center px-5 py-3 rounded-xl text-xs font-bold text-zkBlue bg-white border border-zkBlue hover:bg-zkBlue hover:text-white transition-all">
           Solicitar este Módulo →
@@ -1061,7 +1087,7 @@
           </summary>
           <div class="mt-3 text-sm text-slate-600 leading-relaxed space-y-2">
             <p>
-              Al descargar e instalar el software en su computadora con Windows, verá el botón <strong>"🎁 Activar Prueba Gratuita por 30 Días"</strong>. Con un clic el sistema habilita todas las funciones durante 1 mes completo asociado al código único de su equipo (`HWID`). Si al concluir el mes (o en cualquier momento) decide comprar su licencia Semestral, Anual o Perpetua, simplemente nos envía su código `HWID` por WhatsApp al <strong>+504 9644-7721</strong>, pega la clave recibida y <strong>conserva intactos todos los empleados, fotos, asistencias y planillas que haya registrado</strong>.
+              Al descargar e instalar el software en su computadora con Windows, verá el botón <strong>"🎁 Activar Prueba Gratuita por 30 Días"</strong>. Con un clic el sistema habilita todas las funciones durante 1 mes completo asociado al código único de su equipo (`HWID`). Si al concluir el mes (o en cualquier momento) decide comprar su licencia Semestral, Anual o Perpetua, simplemente nos envía su código `HWID` por WhatsApp al <strong>+504 9368-8877</strong>, pega la clave recibida y <strong>conserva intactos todos los empleados, fotos, asistencias y planillas que haya registrado</strong>.
             </p>
             <a href="#prueba-gratis" class="inline-block text-xs font-bold text-zkGreen hover:underline">
               Ir a la sección de Descarga de Prueba por 30 Días →
@@ -1159,7 +1185,7 @@
           </p>
           <ul class="space-y-2.5 text-sm text-white/90 pt-2">
             <li class="flex items-center gap-2"><span class="text-zkGreen font-extrabold">✓</span> Demostración por Zoom, AnyDesk o Microsoft Teams en 15 minutos</li>
-            <li class="flex items-center gap-2"><span class="text-zkGreen font-extrabold">✓</span> Línea directa de WhatsApp Corporativo: <strong>+504 9644-7721</strong></li>
+            <li class="flex items-center gap-2"><span class="text-zkGreen font-extrabold">✓</span> Línea directa de WhatsApp Corporativo: <strong>+504 9368-8877</strong></li>
             <li class="flex items-center gap-2"><span class="text-zkGreen font-extrabold">✓</span> Implementación disponible en todo Honduras</li>
           </ul>
         </div>
@@ -1170,7 +1196,7 @@
               <img src="./icon.png" alt="HRMS Honduras" class="w-9 h-9 rounded-lg" />
               <div>
                 <h3 class="text-lg font-extrabold text-zkBlue leading-tight">Agende su Demo Ejecutiva</h3>
-                <p class="text-xs text-slate-500">Respuesta inmediata vía WhatsApp (+504 9644-7721)</p>
+                <p class="text-xs text-slate-500">Respuesta inmediata vía WhatsApp (+504 9368-8877)</p>
               </div>
             </div>
             
@@ -1227,22 +1253,125 @@
         <img src="./icon.png" alt="Logo HRMS Honduras" class="w-7 h-7 rounded-md" />
         <p>© 2026 <strong>HRMS Honduras</strong>. Sistema de Recursos Humanos, Auditoría de Asistencia y Planilla para Honduras.</p>
       </div>
-      <p class="font-semibold text-white">WhatsApp Comercial: +504 9644-7721 • Cobertura Nacional</p>
+      <p class="font-semibold text-white">WhatsApp Comercial: +504 9368-8877 • Cobertura Nacional</p>
     </div>
   </footer>
 
   <!-- ==========================================
-       7. BOTÓN FLOTANTE PERMANENTE DE WHATSAPP (9644-7721)
+       7. CHATBOT INTELIGENTE + WHATSAPP (9368-8877)
        ========================================== -->
-  <a href="https://wa.me/50496447721?text=Hola%2C%20vi%20la%20p%C3%A1gina%20web%20de%20HRMS%20Honduras%20y%20me%20gustar%C3%ADa%20agendar%20una%20demo%20para%20automatizar%20mi%20planilla%20y%20asistencia."
-     target="_blank" rel="noopener noreferrer"
-     aria-label="Contactar por WhatsApp al 9644-7721"
-     class="fixed bottom-6 right-6 z-40 flex items-center gap-2.5 bg-zkGreen hover:bg-zkGreen-hover text-white font-bold px-5 py-3.5 rounded-full shadow-2xl hover:scale-105 transition-transform">
-    <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24">
-      <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
-    </svg>
-    <span class="text-sm">WhatsApp: 9644-7721</span>
-  </a>
+  <div id="hrms-chatbot-root" class="fixed bottom-4 right-4 sm:bottom-5 sm:right-5 z-40 flex flex-col items-end gap-2.5">
+    <!-- Globo Teaser (solo escritorio/tablet para no tapar botones del Hero en móvil) -->
+    <div id="chatbot-teaser"
+         class="hidden sm:flex items-start gap-2.5 max-w-[290px] bg-white border border-slate-200 rounded-2xl shadow-xl p-3.5 text-xs text-slate-700 cursor-pointer hover:border-zkGreen transition-all"
+         onclick="openChatbot()">
+      <div class="flex-1 leading-snug">
+        <p class="font-extrabold text-zkBlue">👋 ¡Hola! Soy tu Asistente HRMS</p>
+        <p class="text-slate-600 mt-0.5">¿Deseas ver precios, prueba gratis 30 días, planilla IHSS/RAP o agendar demo?</p>
+      </div>
+      <button type="button" onclick="event.stopPropagation(); dismissTeaser();" aria-label="Cerrar saludo del asistente"
+              class="text-slate-400 hover:text-slate-700 font-bold px-1 leading-none cursor-pointer">✕</button>
+    </div>
+
+    <!-- Ventana del ChatBot -->
+    <div id="chatbot-window" role="dialog" aria-label="Asistente Virtual HRMS Honduras" aria-hidden="true"
+         class="hidden w-[calc(100vw-2rem)] sm:w-[380px] h-[76vh] sm:h-[540px] max-h-[600px] bg-white rounded-2xl shadow-2xl border border-slate-200 flex-col overflow-hidden">
+      <!-- Encabezado -->
+      <div class="bg-zkBlue text-white px-4 py-3 flex items-center justify-between gap-2 shrink-0">
+        <div class="flex items-center gap-2.5 min-w-0">
+          <div class="relative shrink-0">
+            <img src="./icon.png" alt="HRMS Honduras" class="w-9 h-9 rounded-lg bg-white/10 p-0.5" />
+            <span class="absolute -bottom-0.5 -right-0.5 w-3 h-3 rounded-full bg-zkGreen border-2 border-zkBlue"></span>
+          </div>
+          <div class="min-w-0">
+            <p class="text-sm font-extrabold leading-tight truncate">Asistente HRMS Honduras</p>
+            <p class="text-[11px] text-white/80 truncate">● En línea 24/7 • WhatsApp 9368-8877</p>
+          </div>
+        </div>
+        <div class="flex items-center gap-1.5 shrink-0">
+          <a href="https://wa.me/50493688877?text=Hola%2C%20vengo%20del%20ChatBot%20de%20HRMS%20Honduras%20y%20deseo%20informaci%C3%B3n."
+             onclick="trackBotEvent('chatbot_whatsapp_click', { source: 'header_icon' })"
+             target="_blank" rel="noopener noreferrer" aria-label="Abrir WhatsApp +504 9368-8877" title="Ir a WhatsApp (+504 9368-8877)"
+             class="p-1.5 rounded-lg bg-zkGreen hover:bg-zkGreen-hover text-white transition-colors">
+            <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
+              <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+            </svg>
+          </a>
+          <button type="button" onclick="resetChatbotHistory()" aria-label="Reiniciar conversación" title="Reiniciar conversación"
+                  class="p-1.5 rounded-lg bg-white/10 hover:bg-white/20 text-white text-[11px] font-bold cursor-pointer">↺</button>
+          <button type="button" onclick="toggleChatbot()" aria-label="Cerrar asistente"
+                  class="p-1.5 rounded-lg bg-white/10 hover:bg-white/20 text-white text-xs font-extrabold cursor-pointer">✕</button>
+        </div>
+      </div>
+
+      <!-- Área de Mensajes -->
+      <div id="chatbot-messages" class="flex-1 overflow-y-auto p-3.5 space-y-3 bg-slate-50 text-xs leading-relaxed">
+        <div class="bg-white border border-slate-200 rounded-2xl rounded-tl-sm p-3 shadow-sm text-slate-700 space-y-1.5">
+          <p class="font-extrabold text-zkBlue">¡Hola! Bienvenido a HRMS Honduras 👋</p>
+          <p>Soy tu asistente virtual. Puedo ayudarte al instante con:</p>
+          <ul class="list-disc pl-4 space-y-0.5 text-slate-600">
+            <li><strong>Prueba Gratis por 30 Días</strong> (instalador Windows)</li>
+            <li><strong>Planes, Precios y Cotización PDF</strong> en Lempiras</li>
+            <li><strong>Planilla Quincenal/Mensual</strong> con IHSS y RAP</li>
+            <li><strong>ZKTeco, Carnets QR, Auditoría</strong> y Reportes</li>
+          </ul>
+          <p class="text-[11px] text-slate-500 pt-0.5">Selecciona una opción rápida o escribe tu pregunta abajo 👇</p>
+        </div>
+      </div>
+
+      <!-- Respuestas Rápidas -->
+      <div id="chatbot-quick-replies" class="px-3 py-2 bg-white border-t border-slate-200 flex flex-wrap gap-1.5 shrink-0">
+        <button type="button" onclick="startMiniQuoter()"
+                class="px-2.5 py-1 rounded-full bg-zkGreen text-white hover:bg-zkGreen-hover font-extrabold text-[11px] transition-colors cursor-pointer">
+          🧮 Cotizar Mi Plan
+        </button>
+        <button type="button" onclick="botQuickReply('¿Cómo descargo la prueba gratis de 30 días?', 'prueba_30_dias')"
+                class="px-2.5 py-1 rounded-full bg-amber-100 hover:bg-amber-200 text-amber-900 font-bold text-[11px] transition-colors cursor-pointer">
+          ⬇ Prueba 30 Días
+        </button>
+        <button type="button" onclick="botQuickReply('¿Cuáles son los precios y planes?', 'precios_planes')"
+                class="px-2.5 py-1 rounded-full bg-zkBlue-light hover:bg-zkBlue hover:text-white text-zkBlue font-bold text-[11px] transition-colors cursor-pointer">
+          💰 Precios
+        </button>
+        <button type="button" onclick="botQuickReply('¿Cómo funciona la planilla quincenal, IHSS y RAP?', 'planilla_ihss_rap')"
+                class="px-2.5 py-1 rounded-full bg-zkBlue-light hover:bg-zkBlue hover:text-white text-zkBlue font-bold text-[11px] transition-colors cursor-pointer">
+          📊 Planilla IHSS/RAP
+        </button>
+        <button type="button" onclick="botQuickReply('¿Cómo funciona ZKTeco, carnets QR y horas extras?', 'zkteco_extras')"
+                class="px-2.5 py-1 rounded-full bg-zkBlue-light hover:bg-zkBlue hover:text-white text-zkBlue font-bold text-[11px] transition-colors cursor-pointer">
+          ⏱️ ZKTeco/Extras
+        </button>
+        <button type="button" onclick="botQuickReply('¿Cómo funciona la auditoría de ausencias y reportes ejecutivos?', 'auditoria_reportes')"
+                class="px-2.5 py-1 rounded-full bg-zkBlue-light hover:bg-zkBlue hover:text-white text-zkBlue font-bold text-[11px] transition-colors cursor-pointer">
+          📋 Auditoría
+        </button>
+        <button type="button" onclick="botQuickReply('Quiero ver la cotización formal PDF', 'cotizacion_pdf')"
+                class="px-2.5 py-1 rounded-full bg-zkGreen-light hover:bg-zkGreen hover:text-white text-zkGreen font-bold text-[11px] transition-colors cursor-pointer">
+          📄 Cotización PDF
+        </button>
+      </div>
+
+      <!-- Formulario de Entrada -->
+      <form id="chatbot-form" class="p-2.5 bg-white border-t border-slate-200 flex items-center gap-2 shrink-0">
+        <input id="chatbot-input" type="text" autocomplete="off" placeholder="Escribe tu consulta aquí..."
+               class="flex-1 px-3 py-2 rounded-xl border border-slate-300 text-xs text-slate-800 focus:outline-none focus:ring-2 focus:ring-zkBlue" />
+        <button type="submit"
+                class="px-3.5 py-2 rounded-xl bg-zkGreen hover:bg-zkGreen-hover text-white text-xs font-extrabold transition-colors cursor-pointer">
+          Enviar
+        </button>
+      </form>
+    </div>
+
+    <!-- Botón Flotante Principal -->
+    <button id="chatbot-toggle-btn" type="button" onclick="toggleChatbot()" aria-expanded="false" aria-controls="chatbot-window"
+            aria-label="Abrir ChatBot de HRMS Honduras y WhatsApp 9368-8877"
+            class="flex items-center gap-2 bg-zkGreen hover:bg-zkGreen-hover text-white font-extrabold px-4 py-3 sm:px-5 sm:py-3.5 rounded-full shadow-2xl hover:scale-105 transition-transform cursor-pointer">
+      <svg class="w-5 h-5 sm:w-6 sm:h-6 fill-current" viewBox="0 0 24 24">
+        <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+      </svg>
+      <span class="text-xs sm:text-sm">ChatBot • 9368-8877</span>
+    </button>
+  </div>
 
   <!-- ==========================================
        8. MODAL LIGHTBOX PARA AMPLIAR CAPTURAS
@@ -1273,15 +1402,15 @@
       mobileMenu.classList.toggle('hidden');
     });
 
-    // Selector de Capturas en el Hero
+    // Selector de Capturas en el Hero (contraste garantizado en estado activo e inactivo)
     function setHeroShot(src, caption, btnEl) {
       document.getElementById('hero-main-img').src = src;
       document.getElementById('hero-main-caption').innerText = caption;
       document.querySelectorAll('.hero-tab-btn').forEach(btn => {
         btn.classList.remove('bg-zkBlue', 'text-white');
-        btn.classList.add('bg-white', 'text-slate-700');
+        btn.classList.add('bg-white', 'text-slate-700', 'hover:bg-slate-200');
       });
-      btnEl.classList.remove('bg-white', 'text-slate-700');
+      btnEl.classList.remove('bg-white', 'text-slate-700', 'hover:bg-slate-200');
       btnEl.classList.add('bg-zkBlue', 'text-white');
     }
 
@@ -1298,8 +1427,523 @@
     }
 
     document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape') closeLightbox();
+      if (e.key === 'Escape') {
+        closeLightbox();
+        closeChatbot();
+      }
     });
+
+    // ==========================================
+    // CHATBOT INTELIGENTE HRMS HONDURAS (9368-8877)
+    // Incluye: Mini-Cotizador Guiado, Memoria de Sesión y Tracking de Conversión
+    // ==========================================
+    const CHATBOT_WA_NUMBER = '50493688877';
+    const CHATBOT_STORAGE_HISTORY = 'hrms_chatbot_history_v1';
+    const CHATBOT_STORAGE_TEASER = 'hrms_chatbot_teaser_dismissed_v1';
+    const CHATBOT_STORAGE_METRICS = 'hrms_chatbot_metrics_v1';
+
+    let chatbotHistory = [];
+    let quoterState = { employees: null, modality: null };
+
+    // Tracking de conversión (Google Analytics 4, Plausible, GTM y métricas locales)
+    function trackBotEvent(eventName, params = {}) {
+      try {
+        if (typeof window.gtag === 'function') {
+          window.gtag('event', eventName, params);
+        }
+        if (typeof window.plausible === 'function') {
+          window.plausible(eventName, { props: params });
+        }
+        if (Array.isArray(window.dataLayer)) {
+          window.dataLayer.push({ event: eventName, ...params });
+        }
+        const raw = localStorage.getItem(CHATBOT_STORAGE_METRICS);
+        const metrics = raw ? JSON.parse(raw) : { totals: {}, recent: [] };
+        metrics.totals[eventName] = (metrics.totals[eventName] || 0) + 1;
+        metrics.recent.push({ event: eventName, params, at: new Date().toISOString() });
+        if (metrics.recent.length > 50) metrics.recent = metrics.recent.slice(-50);
+        localStorage.setItem(CHATBOT_STORAGE_METRICS, JSON.stringify(metrics));
+      } catch (_) {}
+    }
+
+    window.hrmsBotMetrics = function() {
+      try {
+        return JSON.parse(localStorage.getItem(CHATBOT_STORAGE_METRICS) || '{"totals":{},"recent":[]}');
+      } catch (_) {
+        return { totals: {}, recent: [] };
+      }
+    };
+
+    function saveChatHistory() {
+      try {
+        if (chatbotHistory.length > 40) chatbotHistory = chatbotHistory.slice(-40);
+        sessionStorage.setItem(CHATBOT_STORAGE_HISTORY, JSON.stringify(chatbotHistory));
+      } catch (_) {}
+    }
+
+    function restoreChatHistory() {
+      try {
+        if (sessionStorage.getItem(CHATBOT_STORAGE_TEASER) === '1') {
+          const teaser = document.getElementById('chatbot-teaser');
+          if (teaser) teaser.classList.add('!hidden');
+        }
+        const saved = sessionStorage.getItem(CHATBOT_STORAGE_HISTORY);
+        if (!saved) return;
+        const parsed = JSON.parse(saved);
+        if (!Array.isArray(parsed) || !parsed.length) return;
+        chatbotHistory = parsed;
+        parsed.forEach(item => {
+          renderChatBubble(item.html, item.sender);
+        });
+      } catch (_) {}
+    }
+
+    function resetChatbotHistory() {
+      chatbotHistory = [];
+      quoterState = { employees: null, modality: null };
+      try {
+        sessionStorage.removeItem(CHATBOT_STORAGE_HISTORY);
+      } catch (_) {}
+      const container = document.getElementById('chatbot-messages');
+      if (container) {
+        while (container.children.length > 1) {
+          container.removeChild(container.lastChild);
+        }
+        container.scrollTop = 0;
+      }
+      trackBotEvent('chatbot_reset');
+    }
+
+    function dismissTeaser() {
+      const teaser = document.getElementById('chatbot-teaser');
+      if (teaser) teaser.classList.add('!hidden');
+      try { sessionStorage.setItem(CHATBOT_STORAGE_TEASER, '1'); } catch (_) {}
+    }
+
+    function openChatbot(source = 'button') {
+      const win = document.getElementById('chatbot-window');
+      const btn = document.getElementById('chatbot-toggle-btn');
+      if (!win) return;
+      const wasHidden = win.classList.contains('hidden');
+      dismissTeaser();
+      win.classList.remove('hidden');
+      win.classList.add('flex');
+      win.setAttribute('aria-hidden', 'false');
+      if (btn) btn.setAttribute('aria-expanded', 'true');
+      if (wasHidden) trackBotEvent('chatbot_open', { source });
+      if (window.innerWidth >= 640) {
+        const input = document.getElementById('chatbot-input');
+        if (input) setTimeout(() => input.focus(), 60);
+      }
+    }
+
+    function closeChatbot() {
+      const win = document.getElementById('chatbot-window');
+      const btn = document.getElementById('chatbot-toggle-btn');
+      if (!win) return;
+      win.classList.add('hidden');
+      win.classList.remove('flex');
+      win.setAttribute('aria-hidden', 'true');
+      if (btn) btn.setAttribute('aria-expanded', 'false');
+    }
+
+    function toggleChatbot() {
+      const win = document.getElementById('chatbot-window');
+      if (!win) return;
+      if (win.classList.contains('hidden')) openChatbot('toggle_btn');
+      else closeChatbot();
+    }
+
+    function jumpToSectionFromBot(sectionId, eventName = 'chatbot_section_jump') {
+      trackBotEvent(eventName, { target: sectionId });
+      const el = document.querySelector(sectionId);
+      if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      if (window.innerWidth < 640) closeChatbot();
+    }
+
+    function normalizeText(str) {
+      return (str || '')
+        .toLowerCase()
+        .normalize('NFD')
+        .replace(/[\u0300-\u036f]/g, '');
+    }
+
+    function escapeHtml(str) {
+      return (str || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    function buildWhatsAppCta(waText, source = 'bot_reply', label = '📲 Continuar por WhatsApp (+504 9368-8877)') {
+      const url = `https://wa.me/${CHATBOT_WA_NUMBER}?text=${encodeURIComponent(waText)}`;
+      const safeSource = escapeHtml(source);
+      return `<a href="${url}" target="_blank" rel="noopener noreferrer"
+                 onclick="trackBotEvent('chatbot_whatsapp_click', { source: '${safeSource}' })"
+                 class="inline-flex items-center gap-1.5 mt-2 px-3 py-1.5 rounded-lg bg-zkGreen hover:bg-zkGreen-hover text-white font-bold text-[11px] transition-colors">
+                ${label}
+              </a>`;
+    }
+
+    // ==========================================
+    // MINI-COTIZADOR GUIADO DENTRO DEL CHAT
+    // ==========================================
+    const QUOTER_CATALOG = {
+      '1-15': {
+        tierLabel: '1 a 15 empleados',
+        planName: 'Plan Emprendedor (hasta 15 empleados)',
+        semestral: 'L. 3,900 (pago semestral)',
+        anual: 'L. 6,600 (pago anual — ahorras L. 1,200)',
+        perpetua: 'L. 12,900 (licencia perpetua, pago único)',
+        llave_en_mano: 'Paquete Llave en Mano PYME Inicio: L. 7,900 (licencia anual + instalación + capacitación)'
+      },
+      '16-35': {
+        tierLabel: '16 a 35 empleados',
+        planName: 'Plan PYME Pro ★ Más Vendido (hasta 35 empleados)',
+        semestral: 'L. 5,900 (pago semestral)',
+        anual: 'L. 9,700 (pago anual — ahorras L. 2,100)',
+        perpetua: 'L. 18,500 (licencia perpetua, pago único)',
+        llave_en_mano: 'Paquete Llave en Mano PYME Inicio: L. 7,900 o Empresa Total: L. 14,500 (incluye Horas Extras Automáticas)'
+      },
+      '36-75': {
+        tierLabel: '36 a 75 empleados',
+        planName: 'Plan Empresa (hasta 75 empleados)',
+        semestral: 'L. 8,900 (pago semestral)',
+        anual: 'L. 14,200 (pago anual — ahorras L. 3,600)',
+        perpetua: 'L. 26,900 (licencia perpetua, pago único)',
+        llave_en_mano: 'Paquete Llave en Mano Empresa Total: L. 14,500 (instalación + ZKTeco + Módulo Horas Extras incluido)'
+      },
+      '75+': {
+        tierLabel: 'Más de 75 empleados',
+        planName: 'Plan Corporativo a Medida (+75 empleados)',
+        semestral: 'Cotización corporativa preferencial (semestral)',
+        anual: 'Cotización corporativa preferencial (anual)',
+        perpetua: 'Licencia perpetua corporativa con soporte prioritario',
+        llave_en_mano: 'Implementación Corporativa Llave en Mano (múltiples relojes ZKTeco + capacitación in-situ/remota)'
+      }
+    };
+
+    const MODALITY_LABELS = {
+      semestral: 'Semestral',
+      anual: 'Anual',
+      perpetua: 'Perpetua (Pago Único)',
+      llave_en_mano: 'Llave en Mano'
+    };
+
+    function buildQuoterStep1Html() {
+      return `
+        <p class="font-extrabold text-zkBlue">🧮 Mini-Cotizador HRMS Honduras (Paso 1 de 2)</p>
+        <p>¿Cuántos colaboradores tiene tu empresa actualmente?</p>
+        <div class="pt-1.5 flex flex-wrap gap-1.5">
+          <button type="button" onclick="selectQuoterEmployees('1-15')" class="px-2.5 py-1.5 rounded-lg bg-zkBlue-light hover:bg-zkBlue hover:text-white text-zkBlue font-bold text-[11px] cursor-pointer">1 a 15 empleados</button>
+          <button type="button" onclick="selectQuoterEmployees('16-35')" class="px-2.5 py-1.5 rounded-lg bg-zkBlue-light hover:bg-zkBlue hover:text-white text-zkBlue font-bold text-[11px] cursor-pointer">16 a 35 empleados</button>
+          <button type="button" onclick="selectQuoterEmployees('36-75')" class="px-2.5 py-1.5 rounded-lg bg-zkBlue-light hover:bg-zkBlue hover:text-white text-zkBlue font-bold text-[11px] cursor-pointer">36 a 75 empleados</button>
+          <button type="button" onclick="selectQuoterEmployees('75+')" class="px-2.5 py-1.5 rounded-lg bg-slate-200 hover:bg-zkBlue hover:text-white text-slate-800 font-bold text-[11px] cursor-pointer">Más de 75</button>
+        </div>
+      `;
+    }
+
+    function buildQuoterStep2Html(tierKey) {
+      const tier = QUOTER_CATALOG[tierKey];
+      return `
+        <p class="font-extrabold text-zkBlue">🧮 Paso 2 de 2 — ${tier.tierLabel}</p>
+        <p>Excelente. Para <strong>${tier.tierLabel}</strong> te corresponde el <strong>${tier.planName}</strong>. ¿Qué modalidad prefieres cotizar?</p>
+        <div class="pt-1.5 flex flex-wrap gap-1.5">
+          <button type="button" onclick="selectQuoterModality('${tierKey}', 'semestral')" class="px-2.5 py-1.5 rounded-lg bg-zkBlue-light hover:bg-zkBlue hover:text-white text-zkBlue font-bold text-[11px] cursor-pointer">Semestral</button>
+          <button type="button" onclick="selectQuoterModality('${tierKey}', 'anual')" class="px-2.5 py-1.5 rounded-lg bg-zkGreen-light hover:bg-zkGreen hover:text-white text-zkGreen font-extrabold text-[11px] cursor-pointer">Anual (Recomendado)</button>
+          <button type="button" onclick="selectQuoterModality('${tierKey}', 'perpetua')" class="px-2.5 py-1.5 rounded-lg bg-zkBlue-light hover:bg-zkBlue hover:text-white text-zkBlue font-bold text-[11px] cursor-pointer">Perpetua (Pago Único)</button>
+          <button type="button" onclick="selectQuoterModality('${tierKey}', 'llave_en_mano')" class="px-2.5 py-1.5 rounded-lg bg-amber-100 hover:bg-amber-200 text-amber-900 font-bold text-[11px] cursor-pointer">Llave en Mano</button>
+        </div>
+      `;
+    }
+
+    function buildQuoterResultHtml(tierKey, modKey) {
+      const tier = QUOTER_CATALOG[tierKey] || QUOTER_CATALOG['16-35'];
+      const modLabel = MODALITY_LABELS[modKey] || 'Anual';
+      const priceText = tier[modKey] || tier.anual;
+      const waSummary =
+        `Hola, usé el Mini-Cotizador de HRMS Honduras y deseo cotizar:%0A` +
+        `• Empleados: ${tier.tierLabel}%0A` +
+        `• Plan recomendado: ${tier.planName}%0A` +
+        `• Modalidad: ${modLabel}%0A` +
+        `• Precio estimado: ${priceText}`;
+      const waPlain =
+        `Hola, usé el Mini-Cotizador de HRMS Honduras y deseo cotizar:\n` +
+        `• Empleados: ${tier.tierLabel}\n` +
+        `• Plan recomendado: ${tier.planName}\n` +
+        `• Modalidad: ${modLabel}\n` +
+        `• Precio estimado: ${priceText}`;
+
+      return `
+        <p class="font-extrabold text-zkBlue">✅ Recomendación Exacta para tu Empresa</p>
+        <div class="bg-slate-50 border border-slate-200 rounded-xl p-2.5 space-y-1 text-slate-700">
+          <p><strong>Plan:</strong> ${tier.planName}</p>
+          <p><strong>Modalidad:</strong> ${modLabel}</p>
+          <p><strong>Inversión:</strong> <span class="font-extrabold text-zkGreen">${priceText}</span></p>
+          <p class="text-[11px] text-slate-500">Opcional: Add-on Horas Extras Automáticas (+ L. 2,500, ya incluido en <em>Empresa Total</em>).</p>
+        </div>
+        <div class="pt-1 flex flex-wrap gap-1.5">
+          <a href="./cotizacion.html" target="_blank" rel="noopener noreferrer"
+             onclick="trackBotEvent('chatbot_pdf_click', { source: 'quoter_result', tier: '${tierKey}', modality: '${modKey}' })"
+             class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg bg-zkBlue hover:bg-zkBlue-dark text-white font-bold text-[11px]">
+            📄 Ver Cotización PDF
+          </a>
+          <button type="button" onclick="startMiniQuoter()"
+                  class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg bg-slate-200 hover:bg-slate-300 text-slate-700 font-bold text-[11px] cursor-pointer">
+            ↺ Recotizar
+          </button>
+        </div>
+        ${buildWhatsAppCta(waPlain, `quoter_${tierKey}_${modKey}`, '📲 Enviar Esta Cotización a WhatsApp')}
+      `;
+    }
+
+    function startMiniQuoter() {
+      quoterState = { employees: null, modality: null };
+      openChatbot('mini_quoter');
+      trackBotEvent('chatbot_quoter_start');
+      appendChatMessage('Quiero cotizar el plan ideal para mi empresa', 'user');
+      sendBotWithTyping(buildQuoterStep1Html());
+    }
+
+    function selectQuoterEmployees(tierKey) {
+      const tier = QUOTER_CATALOG[tierKey];
+      if (!tier) return;
+      quoterState.employees = tierKey;
+      trackBotEvent('chatbot_quoter_employees', { tier: tierKey });
+      appendChatMessage(tier.tierLabel, 'user');
+      sendBotWithTyping(buildQuoterStep2Html(tierKey));
+    }
+
+    function selectQuoterModality(tierKey, modKey) {
+      quoterState = { employees: tierKey, modality: modKey };
+      const modLabel = MODALITY_LABELS[modKey] || modKey;
+      trackBotEvent('chatbot_quoter_complete', { tier: tierKey, modality: modKey });
+      appendChatMessage(`Modalidad: ${modLabel}`, 'user');
+      sendBotWithTyping(buildQuoterResultHtml(tierKey, modKey));
+    }
+
+    function getBotReply(rawQuery) {
+      const q = normalizeText(rawQuery);
+
+      // 0. Mini-Cotizador Guiado
+      if (/(cotizar mi plan|que plan me recomiendas|recomendar plan|simulador|mini cotizador|calcular precio|cual plan)/.test(q)) {
+        trackBotEvent('chatbot_quoter_start', { source: 'free_text' });
+        return buildQuoterStep1Html();
+      }
+
+      // 1. Prueba Gratis 30 Días / Instalador
+      if (/(prueba|gratis|gratuit|instalador|descarg|30 dias|un mes|1 mes|trial|\.exe)/.test(q)) {
+        return `
+          <p class="font-extrabold text-zkBlue">⬇️ Prueba Gratis por 30 Días (1 Mes Completo)</p>
+          <p>Puedes descargar el instalador oficial de <strong>HRMS Honduras para Windows 10/11</strong> y evaluar planilla, asistencia ZKTeco/QR, auditoría y reportes sin costo por 30 días.</p>
+          <div class="pt-1 flex flex-wrap gap-1.5">
+            <button type="button" onclick="jumpToSectionFromBot('#prueba-gratis', 'chatbot_trial_jump')"
+                    class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-amber-400 hover:bg-amber-500 text-slate-950 font-extrabold text-[11px] cursor-pointer">
+              ⬇ Ir a Descargar Instalador
+            </button>
+          </div>
+          ${buildWhatsAppCta('Hola, quiero ayuda para instalar la Prueba Gratis por 30 Días de HRMS Honduras.', 'intent_trial')}
+        `;
+      }
+
+      // 2. Planilla Quincenal/Mensual, IHSS, RAP y Vouchers (evaluado ANTES de "plan/precios" para evitar choque "planilla" vs "plan")
+      if (/(planilla|nomina|ihss|rap|quincenal|mensual|voucher|comprobante|deduccion|sueldo|salario|setrass|bono|prestamo)/.test(q)) {
+        return `
+          <p class="font-extrabold text-zkBlue">📊 Planilla Quincenal (50%) y Mensual (100%) — Ley Honduras</p>
+          <ul class="list-disc pl-4 space-y-1 text-slate-600">
+            <li>Alterna en 1 clic entre <strong>Pago Quincenal (50%)</strong> y <strong>Pago Mensual (100%)</strong> en Lempiras (L.).</li>
+            <li>Calcula automáticamente <strong>IHSS Salud EM (2.5%)</strong>, <strong>Pensión IVM (1.0%)</strong> con techo editable (<code>L. 11,903.13</code>) y <strong>RAP (1.5% sobre excedente)</strong>.</li>
+            <li>Integra horas extras, bonos, préstamos y deducciones por ausencias sin justificar.</li>
+            <li>Genera <strong>Reporte Contable Horizontal</strong> con firmas y <strong>Vouchers Individuales</strong> listos para imprimir.</li>
+          </ul>
+          ${buildWhatsAppCta('Hola, quiero ver una demo del cálculo de Planilla Quincenal/Mensual, IHSS y RAP en HRMS Honduras.', 'intent_planilla')}
+        `;
+      }
+
+      // 3. Auditoría de Ausencias y Centro de 5 Reportes Ejecutivos
+      if (/(auditoria|ausencia|falta|justific|reporte|excel|csv|tardanza|vacacion|permiso|sancion)/.test(q)) {
+        return `
+          <p class="font-extrabold text-zkBlue">📋 Auditoría de Marcas y 5 Reportes Ejecutivos</p>
+          <ul class="list-disc pl-4 space-y-1 text-slate-600">
+            <li>Detecta quién <strong>no marcó entrada</strong> hoy y permite en 1 clic <strong>✓ Justificar (Aprobar Pago)</strong> o <strong>🚫 Aplicar Deducción</strong> automática del día en planilla.</li>
+            <li><strong>5 Reportes Ejecutivos</strong>: Consolidado, Horas Extras, Permisos/Vacaciones, Tardanzas y Ausencias/Deducciones.</li>
+            <li>Exportación directa a <strong>Excel (CSV)</strong> e impresión en <strong>PDF Oficial</strong>.</li>
+          </ul>
+          ${buildWhatsAppCta('Hola, me interesa el módulo de Auditoría de Ausencias y Reportes Ejecutivos de HRMS Honduras.', 'intent_auditoria')}
+        `;
+      }
+
+      // 4. ZKTeco, Biométrico, QR, Carnets y Horas Extras Automáticas
+      if (/(zkteco|biometrico|reloj|huella|rostro|qr|carnet|gafete|horario|extra|4370|usb|rfid|hikvision)/.test(q)) {
+        return `
+          <p class="font-extrabold text-zkBlue">⏱️ ZKTeco TCP/IP, Carnets QR y Horas Extras Automáticas</p>
+          <ul class="list-disc pl-4 space-y-1 text-slate-600">
+            <li><strong>Sincronización ZKTeco (puerto 4370)</strong>: descarga marcas de huella/rostro en 5 segundos sin usar memoria USB.</li>
+            <li><strong>Carnets Corporativos con Foto y QR</strong>: imprime pliegos de gafetes PVC y registra marcas con lector QR USB o RFID.</li>
+            <li><strong>Add-on Horarios y Horas Extras Automáticas (+ L. 2,500)</strong>: calcula extras (+25%, +50%, +75%, +100%) al marcar salida según horario contratado (incluido en <em>Empresa Total</em>).</li>
+          </ul>
+          ${buildWhatsAppCta('Hola, deseo información sobre sincronización ZKTeco, Carnets QR y Horas Extras Automáticas.', 'intent_zkteco')}
+        `;
+      }
+
+      // 5. Cotización Formal PDF
+      if (/(cotizacion|cotizar|pdf|proforma|formal|presupuesto)/.test(q)) {
+        return `
+          <p class="font-extrabold text-zkBlue">📄 Cotización Formal B2B (Lista para PDF)</p>
+          <p>Puedes abrir nuestra cotización formal editable e imprimible en PDF con todos los planes, paquetes <em>Llave en Mano</em> y condiciones comerciales:</p>
+          <div class="pt-1 flex flex-wrap gap-1.5">
+            <a href="./cotizacion.html" target="_blank" rel="noopener noreferrer"
+               onclick="trackBotEvent('chatbot_pdf_click', { source: 'intent_pdf' })"
+               class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-zkBlue hover:bg-zkBlue-dark text-white font-bold text-[11px]">
+              👉 Abrir Cotización Formal PDF
+            </a>
+            <button type="button" onclick="startMiniQuoter()"
+                    class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg bg-zkGreen-light hover:bg-zkGreen hover:text-white text-zkGreen font-bold text-[11px] cursor-pointer">
+              🧮 Usar Mini-Cotizador
+            </button>
+          </div>
+          ${buildWhatsAppCta('Hola, revisé la Cotización Formal PDF y deseo una propuesta a nombre de mi empresa.', 'intent_pdf')}
+        `;
+      }
+
+      // 6. Precios y Planes (usando límite de palabra \bplan(es)?\b)
+      if (/(precio|costo|cuanto|vale|valor|licencia|llave en mano|emprendedor|pyme|empresa|paquete|\bplan(es)?\b)/.test(q)) {
+        return `
+          <p class="font-extrabold text-zkBlue">💰 Planes y Precios HRMS Honduras (Lempiras)</p>
+          <ul class="list-disc pl-4 space-y-1 text-slate-600">
+            <li><strong>Emprendedor (hasta 15 emp.)</strong>: L. 3,900 semestral • L. 6,600 anual • L. 12,900 perpetua.</li>
+            <li><strong>★ PYME Pro (hasta 35 emp.)</strong>: L. 5,900 semestral • L. 9,700 anual • L. 18,500 perpetua.</li>
+            <li><strong>Empresa (hasta 75 emp.)</strong>: L. 8,900 semestral • L. 14,200 anual • L. 26,900 perpetua.</li>
+            <li><strong>Llave en Mano</strong>: <em>PYME Inicio</em> L. 7,900 • <em>Empresa Total</em> L. 14,500 (incluye Módulo Horas Extras).</li>
+          </ul>
+          <div class="pt-1 flex flex-wrap gap-1.5">
+            <button type="button" onclick="startMiniQuoter()"
+                    class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-zkGreen text-white hover:bg-zkGreen-hover font-bold text-[11px] cursor-pointer">
+              🧮 Calcular Mi Plan Exacto
+            </button>
+            <button type="button" onclick="jumpToSectionFromBot('#precios', 'chatbot_prices_jump')"
+                    class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-zkBlue-light hover:bg-zkBlue hover:text-white text-zkBlue font-bold text-[11px] cursor-pointer">
+              Ver Tabla de Precios →
+            </button>
+          </div>
+          ${buildWhatsAppCta('Hola, vi los precios de HRMS Honduras en el ChatBot y quiero cotizar el plan ideal para mi empresa.', 'intent_precios')}
+        `;
+      }
+
+      // 7. Offline, Privacidad y Requisitos de PC
+      if (/(offline|internet|windows|requisito|pc|computadora|laptop|privacidad|seguridad|respaldo|backup|contrasena|nube|servidor)/.test(q)) {
+        return `
+          <p class="font-extrabold text-zkBlue">💻 100% Offline-First y Privado en tu PC</p>
+          <ul class="list-disc pl-4 space-y-1 text-slate-600">
+            <li><strong>Requisitos mínimos</strong>: Windows 10 u 11 (64 bits), 4 GB RAM y 500 MB de espacio.</li>
+            <li><strong>Sin internet obligatorio</strong>: toda tu planilla y expediente vive localmente en tu empresa, nunca en servidores de terceros.</li>
+            <li>Incluye <strong>Contraseña Maestra</strong> y exportación de respaldo local en 1 clic.</li>
+          </ul>
+          ${buildWhatsAppCta('Hola, tengo una consulta sobre los requisitos técnicos y la instalación local de HRMS Honduras.', 'intent_offline')}
+        `;
+      }
+
+      // 8. Agendar Demo / Contacto
+      if (/(demo|demostracion|agendar|cita|whatsapp|telefono|hablar|asesor|contacto|zoom|anydesk|teams)/.test(q)) {
+        return `
+          <p class="font-extrabold text-zkBlue">🗓️ Agenda tu Demostración en Vivo (15 min)</p>
+          <p>Te mostramos en vivo por Zoom, AnyDesk o Teams cómo sincronizar ZKTeco, auditar ausencias y calcular tu planilla real.</p>
+          <div class="pt-1">
+            <button type="button" onclick="jumpToSectionFromBot('#contacto', 'chatbot_demo_jump')"
+                    class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-zkBlue-light hover:bg-zkBlue hover:text-white text-zkBlue font-bold text-[11px] cursor-pointer">
+              Ir al Formulario de Demo →
+            </button>
+          </div>
+          ${buildWhatsAppCta('Hola, deseo agendar una demostración en vivo de 15 minutos de HRMS Honduras.', 'intent_demo')}
+        `;
+      }
+
+      // 9. Saludos / Ayuda
+      if (/^(hola|buen(os|as)|hey|saludos|gracias|ayuda|menu)\b/.test(q)) {
+        return `
+          <p class="font-extrabold text-zkBlue">¡Con gusto te ayudo! 🙌</p>
+          <p>Puedes usar el <strong>🧮 Mini-Cotizador</strong> o preguntarme sobre <strong>Prueba Gratis 30 Días</strong>, <strong>Precios</strong>, <strong>Planilla IHSS/RAP</strong>, <strong>ZKTeco/QR</strong> o <strong>Auditoría de Ausencias</strong>.</p>
+          ${buildWhatsAppCta('Hola, necesito asesoría personalizada sobre HRMS Honduras.', 'intent_greeting')}
+        `;
+      }
+
+      // 10. Fallback inteligente: lleva la consulta exacta a WhatsApp
+      return `
+        <p class="font-extrabold text-zkBlue">Gracias por tu consulta 👍</p>
+        <p>Puedo responderte al instante sobre <strong>Precios</strong>, <strong>Prueba Gratis 30 Días</strong>, <strong>Planilla IHSS/RAP</strong>, <strong>ZKTeco/Carnets QR</strong>, <strong>Auditoría/Reportes</strong> o <strong>Requisitos Offline</strong>.</p>
+        <p class="text-slate-600 mt-1">Si deseas atención directa de un asesor para esta consulta específica, envíala en 1 clic:</p>
+        ${buildWhatsAppCta(`Hola, tengo esta consulta desde la web de HRMS Honduras: "${rawQuery}"`, 'intent_fallback')}
+      `;
+    }
+
+    function renderChatBubble(html, sender) {
+      const container = document.getElementById('chatbot-messages');
+      if (!container) return;
+      const wrapper = document.createElement('div');
+      if (sender === 'user') {
+        wrapper.className = 'flex justify-end';
+        wrapper.innerHTML = `<div class="max-w-[85%] bg-zkBlue text-white rounded-2xl rounded-tr-sm px-3.5 py-2 shadow-sm">${escapeHtml(html)}</div>`;
+      } else {
+        wrapper.className = 'flex justify-start';
+        wrapper.innerHTML = `<div class="max-w-[92%] bg-white border border-slate-200 rounded-2xl rounded-tl-sm p-3 shadow-sm text-slate-700 space-y-1">${html}</div>`;
+      }
+      container.appendChild(wrapper);
+      container.scrollTop = container.scrollHeight;
+    }
+
+    function appendChatMessage(html, sender) {
+      renderChatBubble(html, sender);
+      chatbotHistory.push({ html, sender });
+      saveChatHistory();
+    }
+
+    function sendBotWithTyping(botHtml) {
+      const container = document.getElementById('chatbot-messages');
+      if (!container) return;
+      const typingEl = document.createElement('div');
+      typingEl.className = 'flex justify-start';
+      typingEl.innerHTML = `<div class="bg-white border border-slate-200 rounded-2xl rounded-tl-sm px-3.5 py-2.5 shadow-sm flex items-center gap-1" aria-label="Escribiendo">
+        <span class="chatbot-dot"></span><span class="chatbot-dot"></span><span class="chatbot-dot"></span>
+      </div>`;
+      container.appendChild(typingEl);
+      container.scrollTop = container.scrollHeight;
+
+      setTimeout(() => {
+        typingEl.remove();
+        appendChatMessage(botHtml, 'bot');
+      }, 280);
+    }
+
+    function handleUserChatQuery(text, source = 'free_text') {
+      const trimmed = (text || '').trim();
+      if (!trimmed) return;
+      openChatbot(source);
+      trackBotEvent('chatbot_message_sent', { source, length: trimmed.length });
+      appendChatMessage(trimmed, 'user');
+      sendBotWithTyping(getBotReply(trimmed));
+    }
+
+    function botQuickReply(text, topic = 'quick_reply') {
+      trackBotEvent('chatbot_quick_reply', { topic });
+      handleUserChatQuery(text, `quick_${topic}`);
+    }
+
+    const chatbotForm = document.getElementById('chatbot-form');
+    if (chatbotForm) {
+      chatbotForm.addEventListener('submit', function(e) {
+        e.preventDefault();
+        const input = document.getElementById('chatbot-input');
+        if (!input) return;
+        const val = input.value.trim();
+        if (!val) return;
+        input.value = '';
+        handleUserChatQuery(val, 'input_submit');
+      });
+    }
+
+    // Restaurar historial de conversación de la sesión actual (sessionStorage)
+    restoreChatHistory();
 
     // Descarga del Instalador de Prueba por 30 Días + Registro del Prospecto en WhatsApp
     const trialForm = document.getElementById('trial-download-form');
@@ -1326,12 +1970,12 @@
                     `• *Empresa:* ${encodeURIComponent(empresa)}%0A` +
                     `• *WhatsApp:* ${encodeURIComponent(whatsapp)}`;
         setTimeout(() => {
-          window.open(`https://wa.me/50496447721?text=${msg}`, '_blank');
+          window.open(`https://wa.me/50493688877?text=${msg}`, '_blank');
         }, 400);
       });
     }
 
-    // Envío del formulario directo al WhatsApp +504 9644-7721
+    // Envío del formulario directo al WhatsApp +504 9368-8877
     const leadForm = document.getElementById('lead-form');
     leadForm.addEventListener('submit', function(e) {
       e.preventDefault();
@@ -1346,7 +1990,7 @@
                       `• *Cantidad de Empleados:* ${encodeURIComponent(empleados)}%0A` +
                       `• *Celular:* ${encodeURIComponent(celular)}`;
 
-      window.open(`https://wa.me/50496447721?text=${mensaje}`, '_blank');
+      window.open(`https://wa.me/50493688877?text=${mensaje}`, '_blank');
     });
   </script>
 </body>
